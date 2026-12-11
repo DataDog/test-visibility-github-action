@@ -96,8 +96,8 @@ runs:
         echo "$GITHUB_ACTION_PATH" >> $GITHUB_PATH
       shell: bash
       env:
-        INSTALLATION_SCRIPT_URL: https://install.datadoghq.com/scripts/install_test_visibility_v17.sh
-        INSTALLATION_SCRIPT_CHECKSUM: 669f7969cd53bea87a49c611455272fcd809fc9a08d053a1b76e9c5958c1b3e5
+        INSTALLATION_SCRIPT_URL: https://install.datadoghq.com/scripts/install_test_visibility_v18.sh
+        INSTALLATION_SCRIPT_CHECKSUM: 02f2ca552176a99d5d6dc4b7fd7a18bd66ffd98d67b3de2be7c705ff62a057eb
         GITHUB_ACTION_PATH: ${{ github.action_path }}
 
     - name: Get Go cache directories
